@@ -1,13 +1,29 @@
-# Functional Requirements
-• The system will have a bride card for each bride that includes: name, phone, email, date, seamstress, measurements.
-• The system will allow employees and the manager to update bride details and upload before/after photos.
-• Each bride will fill out a measurement form via a dedicated link - the data will be saved in the bride's profile.
-• The system will allow employees and the manager to update an organization form that includes: makeup artist, hairstylist, food, cleaning.
-• The system will allow employees and the manager to update appointments in the calendar for each bride according to the type of appointment (first/second measurement).
-• The system will send an automatic reminder via SMS to the bride a week before the appointment.
-• The system will automatically send an SMS notification to employees about any cancellation/change of appointments made in the system.
-• The system will allow the team and the manager to track and update payments for each bride.
-• The system will allow the manager to generate reports on payments, a list of brides in treatment, lists of brides who have completed a process, an option to print a bride profile.
-• Each employee will be able to log in and out of the system and will have a monthly hours report that will be updated according to the click of the log in and log out button.
-• The system will display a bride history with the option to filter by status (completed/in process).
-• The site will be separate and designed in white and gold.
+
+Functional Requirements
+The system will provide a Bride Card for each bride including:
+Name, Phone, Email, Wedding Date, Assigned Seamstress, Measurements.
+
+The system will allow Employees and the Manager to update bride details and upload before/after photos.
+
+Each bride will fill out a Measurement Form through a dedicated link, and the data will be saved in her profile.
+
+The system will allow Employees and the Manager to update a Preparation Form including:
+Makeup Artist, Hairstylist, Food Order, Salon Cleaning.
+
+The system will allow Employees and the Manager to manage and update appointments in the calendar
+for each bride according to the type of appointment (first/second fitting).
+
+The system will automatically send an SMS reminder to the bride one week before the appointment.
+
+The system will automatically notify employees via SMS for any appointment cancellation or change.
+
+The system will allow the team and the manager to track and update payment statuses manually for each bride.
+
+The system will allow the Manager to generate reports for:
+Payments, Brides in treatment, Brides who completed the process, and Print Bride Profiles.
+
+Each employee will be able to Clock In/Clock Out and have a monthly working hours report updated based on login/logout actions.
+
+The system will display the Brides History, with an option to filter by status (Completed / In Progress).
+
+The website will be a separate system designed with a White and Gold theme.
