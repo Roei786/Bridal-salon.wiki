@@ -1,9 +1,9 @@
-Bridal Salon Management System
+# Bridal Salon Management System
 Welcome to the official documentation for the Bridal Salon Management System project!
 
 This system is designed to manage the operations of a bridal salon, including handling bride profiles, managing appointments, tracking payments, organizing preparation day details, employee shift management, and more.
 
-📋 Table of Contents
+## 📋 Table of Contents
 [Project Overview](https://github.com/Roei786/Bridal-salon/wiki/Project-Overview)
 
 [Functional Requirements](https://github.com/Roei786/Bridal-salon/wiki/Functional-Requirements)
@@ -18,7 +18,7 @@ This system is designed to manage the operations of a bridal salon, including ha
 
 [Sequence Diagrams](https://github.com/Roei786/Bridal-salon/wiki/Sequence-Diagrams)
 
-🎯 Purpose of the System
+## 🎯 Purpose of the System
 The Bridal Salon Management System aims to simplify the daily operations of the bridal salon by:
 
 Managing bride information and history.
@@ -35,7 +35,7 @@ Generating administrative reports.
 
 Ensuring smooth communication between staff members.
 
-📌 Technologies Used
+## 📌 Technologies Used
 React.js (Vite) – for the frontend interface
 
 Firebase Authentication – for secure user login
@@ -46,7 +46,7 @@ Firebase Functions (Optional) – for backend logic
 
 SMS Services – for notifications
 
-👥 Roles in the System
+## 👥 Roles in the System
 Admin (Manager): Full control over the system, including user management, bride management, financial tracking, and reporting.
 
 Employee: Responsible for updating bride profiles, managing appointments, clocking shifts, and assisting on preparation day.
