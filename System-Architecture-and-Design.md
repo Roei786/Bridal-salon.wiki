@@ -160,6 +160,12 @@ Step | Description
 4 | Firestore Database stores and synchronizes real-time updates.
 5 | Frontend reflects changes live via Firestore listeners and triggers notifications if needed.
 
+![architecture layer](https://github.com/user-attachments/assets/77f976cc-0519-48a4-949e-55cc2dba39c1)
+
+Summary
+The bridal salon management system is designed with modularity, real-time synchronization, and role-based access control in mind.
+Using a three-tier architecture guarantees that presentation, business logic, and data storage are well-separated, making the system scalable, maintainable, and user-friendly for both administrative staff and brides.
+
 </div></div>
 <!--EndFragment-->
 </body>
