@@ -169,100 +169,143 @@ Here is the high-level overview of the system architecture based on three-tier d
 The bridal salon management system is designed with modularity, real-time synchronization, and role-based access control in mind.
 Using a three-tier architecture guarantees that presentation, business logic, and data storage are well-separated, making the system scalable, maintainable, and user-friendly for both administrative staff and brides.
 
-Detailed Design
-Object Identification
+# Detailed Design
+
+## 1. Object Identification
 The following are the main objects identified in the Bridal Salon Management System:
 
-Bride: Represents a registered bride using the salon services.
+- **Bride**: Represents a registered bride using the salon services.
+- **Employee**: Represents staff members managing the salon operations.
+- **Admin**: A specialized Employee with elevated permissions.
+- **Appointment**: Represents a scheduled event (measurement, preparation).
+- **PreparationForm**: Contains information about the bride's preparation day (makeup, hair styling, breakfast, cleaning).
+- **Measurement**: Stores dress fitting measurements.
+- **Payment**: Tracks manual payment status for each bride.
+- **Shift**: Represents an employee's work session (clock-in/out).
+- **Report**: Represents a generated monthly report for management.
 
-Employee: Represents staff members managing the salon operations.
+---
 
-Admin: A specialized Employee with elevated permissions.
-
-Appointment: Represents a scheduled event (measurement, preparation).
-
-PreparationForm: Contains information about the bride's preparation day (makeup, hair styling, breakfast, cleaning).
-
-Measurement: Stores dress fitting measurements.
-
-Payment: Tracks manual payment status for each bride.
-
-Shift: Represents an employee's work session (clock-in/out).
-
-Report: Represents a generated monthly report for management.
-
-Class Structure
+## 2. Class Structure
 Each main object is represented by a class with relevant attributes and methods:
 
-Bride:
+### 2.1 Bride
+- **Attributes**:
+  - fullName
+  - phoneNumber
+  - email
+  - weddingDate
+  - assignedSeamstress
+  - paymentStatus
+  - historyStatus
+  - measurements
+  - preparationForm
+  - images
+- **Methods**:
+  - updateProfile()
+  - uploadImages()
+  - viewHistory()
 
-Attributes: fullName, phoneNumber, email, weddingDate, assignedSeamstress, paymentStatus, historyStatus, measurements, preparationForm, images
+### 2.2 Employee
+- **Attributes**:
+  - fullName
+  - email
+  - role (Admin/Employee)
+- **Methods**:
+  - clockIn()
+  - clockOut()
+  - viewAssignedBrides()
 
-Methods: updateProfile(), uploadImages(), viewHistory()
+### 2.3 Admin (inherits from Employee)
+- **Methods**:
+  - addEmployee()
+  - manageShifts()
+  - generateReports()
 
-Employee:
+### 2.4 Appointment
+- **Attributes**:
+  - brideId
+  - date
+  - time
+  - type (measurement/preparation)
+  - status
+- **Methods**:
+  - scheduleAppointment()
+  - cancelAppointment()
 
-Attributes: fullName, email, role (Admin/Employee)
+### 2.5 PreparationForm
+- **Attributes**:
+  - makeupConfirmed
+  - hairStylingConfirmed
+  - breakfastOrdered
+  - salonCleaningConfirmed
+  - notes
+- **Methods**:
+  - updatePreparationForm()
 
-Methods: clockIn(), clockOut(), viewAssignedBrides()
+### 2.6 Measurement
+- **Attributes**:
+  - bust
+  - waist
+  - hips
+  - notes
+- **Methods**:
+  - updateMeasurement()
 
-Admin (inherits from Employee):
+### 2.7 Payment
+- **Attributes**:
+  - brideId
+  - amountDue
+  - isPaid
+  - dueDate
+- **Methods**:
+  - updatePaymentStatus()
+  - sendReminder()
 
-Methods: addEmployee(), manageShifts(), generateReports()
+### 2.8 Shift
+- **Attributes**:
+  - employeeId
+  - clockInTime
+  - clockOutTime
+  - totalHours
+- **Methods**:
+  - calculateShiftDuration()
 
-Appointment:
+### 2.9 Report
+- **Attributes**:
+  - reportType
+  - month
+  - year
+  - data
+  - generatedAt
+  - generatedBy
+- **Methods**:
+  - generateMonthlyReport()
 
-Attributes: brideId, date, time, type (measurement/preparation), status
+---
 
-Methods: scheduleAppointment(), cancelAppointment()
+## 3. Class Relationships
+- A **Bride** can have multiple **Appointments**.
+- A **Bride** has one **PreparationForm** and multiple **Measurements**.
+- An **Employee** can manage multiple **Brides** and multiple **Shifts**.
+- An **Admin** manages **Employees** and generates **Reports**.
+- **Payments** are linked to a **Bride** profile manually by staff.
 
-PreparationForm:
+---
 
-Attributes: makeupConfirmed, hairStylingConfirmed, breakfastOrdered, salonCleaningConfirmed, notes
+## 4. Design Patterns
+- **DTO (Data Transfer Objects)**: Used to safely and efficiently transfer data between layers.
+- **Role-Based Access Control (RBAC)**: Different functionalities for Admin and Employee users.
+- **Real-Time Listeners (Firestore feature)**: Used to automatically update frontend when data changes in Firestore.
 
-Methods: updatePreparationForm()
+---
 
-Measurement:
+## 5. Class Diagram
+Visual representation of the main objects and their relations:
 
-Attributes: bust, waist, hips, notes
+![Class Diagram](../images/classdiagram.png)
 
-Methods: updateMeasurement()
-
-Payment:
-
-Attributes: brideId, amountDue, isPaid, dueDate
-
-Methods: updatePaymentStatus(), sendReminder()
-
-Shift:
-
-Attributes: employeeId, clockInTime, clockOutTime, totalHours
-
-Methods: calculateShiftDuration()
-
-Report:
-
-Attributes: reportType, month, year, data, generatedAt, generatedBy
-
-Methods: generateMonthlyReport()
-
-Class Relationships
-A Bride can have multiple Appointments.
-
-A Bride has one PreparationForm and multiple Measurements.
-
-An Employee can manage multiple Brides and multiple Shifts.
-
-An Admin manages Employees and generates Reports.
-
-Payments are linked to a Bride profile manually by staff.
-
-Design Patterns
-DTO (Data Transfer Objects): Used to safely and efficiently transfer data between layers.
-
-Role-Based Access Control (RBAC): Different functionalities for Admin and Employee users.
-
-Real-Time Listeners (Firestore feature): Used to automatically update frontend when data changes in Firestore.
+---
 
 </div></div>
 <!--EndFragment-->
