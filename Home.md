@@ -10,6 +10,8 @@ This system is designed to manage the operations of a bridal salon, including ha
 
 [Functional Requirements](https://github.com/Roei786/Bridal-salon/wiki/Functional-Requirements)
 
+[Risk assessments](https://github.com/Roei786/Bridal-salon/wiki/Risk-assessments)
+
 [System Architecture and Design](https://github.com/Roei786/Bridal-salon/wiki/System-Architecture-and-Design)
 
 [Sequence Diagrams](https://github.com/Roei786/Bridal-salon/wiki/Sequence-Diagrams)
