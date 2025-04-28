@@ -303,7 +303,7 @@ Each main object is represented by a class with relevant attributes and methods:
 ## 5. Class Diagram
 Visual representation of the main objects and their relations:
 
-![Class Diagram](../images/classdiagram.png)
+![class diagram](https://github.com/user-attachments/assets/679512ee-84dc-4ec2-882e-fae6cf72773d)
 
 ---
 
