@@ -8,7 +8,7 @@ This system is designed to manage the operations of a bridal salon, including ha
 
 [ERD (Entity-Relationship Diagram)](https://github.com/Roei786/Bridal-salon/wiki/ERD)
 
-[Functional Requirements](https://github.com/Roei786/Bridal-salon/wiki/Functional-Requirements)
+[Requirements](https://github.com/Roei786/Bridal-salon/wiki/Functional-Requirements)
 
 [Risk assessments](https://github.com/Roei786/Bridal-salon/wiki/Risk-assessments)
 
