@@ -6,17 +6,17 @@ This system is designed to manage the operations of a bridal salon, including ha
 ## 📋 Table of Contents
 [Project Overview](https://github.com/Roei786/Bridal-salon/wiki/Project-Overview)
 
+[ERD (Entity-Relationship Diagram)](https://github.com/Roei786/Bridal-salon/wiki/ERD)
+
 [Functional Requirements](https://github.com/Roei786/Bridal-salon/wiki/Functional-Requirements)
 
 [System Architecture and Design](https://github.com/Roei786/Bridal-salon/wiki/System-Architecture-and-Design)
 
-[Use Cases](https://github.com/Roei786/Bridal-salon/wiki/Use-Cases)
-
-[ERD (Entity-Relationship Diagram)](https://github.com/Roei786/Bridal-salon/wiki/ERD)
+[Sequence Diagrams](https://github.com/Roei786/Bridal-salon/wiki/Sequence-Diagrams)
 
 [UML Diagrams](https://github.com/Roei786/Bridal-salon/wiki/UML-Diagrams)
 
-[Sequence Diagrams](https://github.com/Roei786/Bridal-salon/wiki/Sequence-Diagrams)
+[Use Cases](https://github.com/Roei786/Bridal-salon/wiki/Use-Cases)
 
 ## 🎯 Purpose of the System
 The Bridal Salon Management System aims to simplify the daily operations of the bridal salon by:
