@@ -1,6 +1,6 @@
 # **Use Cases - Bridal Salon System**
 
-**Bride Card Management**
+## **Bride Card Management**
 Players:
 Association employees, administrator
 Prerequisites:
@@ -14,7 +14,7 @@ Exceptions:
 Final result:
 Bride card complete and updated
 
-**Bride fills out a measurement form**
+## **Bride fills out a measurement form**
 Players:
 Bride
 Prerequisites:
@@ -26,7 +26,7 @@ Normal flow:
 Final result:
 Measurement details updated in the profile
 
-**Update the organization form**
+## **Update the organization form**
 Players:
 Association employees, administrator
 Prerequisites:
@@ -38,7 +38,7 @@ Flow Normal:
 Final result:
 Complete and up-to-date organization form
 
-**Manage appointments in the diary**
+## **Manage appointments in the diary**
 Players:
 Association employees, manager
 Prerequisites:
@@ -54,7 +54,7 @@ Exceptions:
 Final result:
 The appointment is updated in the diary and a reminder is sent
 
-**Payment tracking**
+## **Payment tracking**
 Players:
 Association employees, manager
 Prerequisites:
@@ -70,7 +70,7 @@ Exceptions:
 Final result:
 Payment status is updated and reportable
 
-**Automatic alerts to the team**
+## **Automatic alerts to the team**
 Actors:
 System
 Prerequisites:
@@ -81,7 +81,7 @@ Normal flow:
 Final result:
 The salon team is updated on the changes
 
-**Bride history**
+## **Bride history**
 Actors:
 Association employees, manager
 Prerequisites:
@@ -93,7 +93,7 @@ Normal flow:
 Final result:
 The team sees a snapshot of the brides in the system
 
-**Registering an employee's login and logout**
+## **Registering an employee's login and logout**
 Actors:
 Employee, manager
 Prerequisites:
