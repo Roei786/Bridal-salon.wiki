@@ -165,7 +165,7 @@ Step | Description
 Here is the high-level overview of the system architecture based on three-tier design:
 ![architecture layer](https://github.com/user-attachments/assets/77f976cc-0519-48a4-949e-55cc2dba39c1)
 
-Summary
+## Summary
 The bridal salon management system is designed with modularity, real-time synchronization, and role-based access control in mind.
 Using a three-tier architecture guarantees that presentation, business logic, and data storage are well-separated, making the system scalable, maintainable, and user-friendly for both administrative staff and brides.
 
