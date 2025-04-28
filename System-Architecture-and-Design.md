@@ -160,6 +160,7 @@ Step | Description
 4 | Firestore Database stores and synchronizes real-time updates.
 5 | Frontend reflects changes live via Firestore listeners and triggers notifications if needed.
 
+Layered Architecture Diagram
 ![architecture layer](https://github.com/user-attachments/assets/77f976cc-0519-48a4-949e-55cc2dba39c1)
 
 Summary
