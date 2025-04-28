@@ -16,9 +16,9 @@ This system is designed to manage the operations of a bridal salon, including ha
 
 [Sequence Diagrams](https://github.com/Roei786/Bridal-salon/wiki/Sequence-Diagrams)
 
-[Use case Diagrams](https://github.com/Roei786/Bridal-salon/wiki/UML-Diagrams)
+[Use case diagram](https://github.com/Roei786/Bridal-salon/wiki/UML-Diagrams)
 
-[Use Case Temlates](https://github.com/Roei786/Bridal-salon/wiki/Use-Cases)
+[Use Case Temlate](https://github.com/Roei786/Bridal-salon/wiki/Use-Cases)
 
 ## 🎯 Purpose of the System
 The Bridal Salon Management System aims to simplify the daily operations of the bridal salon by:
