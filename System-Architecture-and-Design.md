@@ -307,34 +307,47 @@ Visual representation of the main objects and their relations:
 
 ---
 # Sequence Diagrams
-## 1.Bride fills Measurement Form
 
-![Bride fills Measurement Form - sequence diagram](https://github.com/user-attachments/assets/19c4fe99-0938-45a9-bff1-87ea39533b4a)
+1. Bride fills Measurement Form
 
----
-## 2.Admin / Employee manages Bride Profile
+![Bride fills Measurement Form - sequence diagram](https://github.com/user-attachments/assets/533b4e21-654d-457e-93f2-9918472f048b)
 
-![Admin or Employee manages Bride Profile - sequence diagram](https://github.com/user-attachments/assets/d544f571-9dbb-4177-b49d-bfebbbde3f52)
 
----
-## 3.Employee Books Appointment
+2. Admin or Employee manages Bride Profile
 
-![Employee Books Appointment - sequence diagram](https://github.com/user-attachments/assets/07e0156c-89fc-4103-b337-72d3b4de192e)
+![Admin or Employee manages Bride Profile - sequence diagram](https://github.com/user-attachments/assets/c8ea1e7d-92e0-46e1-a329-b151fff0686f)
 
----
-## 4.Clock In/Clock Out Employee
+3. Admin or Employee Updates Preparation Form
 
-![Clock In or Clock Out Employee - sequence diagram](https://github.com/user-attachments/assets/75d7feeb-403a-448a-9e23-9b4e978227c8)
+![Update Preparation Form - sequence diagram](https://github.com/user-attachments/assets/35139b74-787b-48b2-b3bf-f0e2c6663a4c)
 
----
-## 5.Admin generates Reports
+4. Admin or Employee Books Appointment
 
-![Admin generates Reports - sequence diagram](https://github.com/user-attachments/assets/1506c44e-0118-4023-a50c-5d2bf73c1ecd)
+![Employee Books Appointment - sequence diagram](https://github.com/user-attachments/assets/2913047a-43db-482a-a817-f0efa42e46ca)
 
----
-## 6.Update Preparation Form
+5. Admin or Employee Tracks Payments
 
-![Update Preparation Form - sequence diagram](https://github.com/user-attachments/assets/7e8b662d-3f63-4500-a363-4be45e51df16)
+![Track Payments - sequence diagram](https://github.com/user-attachments/assets/3bb0c219-bbf9-4659-a973-38ae5a09c303)
+
+6. Admin or Employee Views Bride History
+
+![View Bride History - sequence diagram](https://github.com/user-attachments/assets/423cb9d5-b9da-45c9-90bd-ea61a6072f8c)
+
+7. Admin or Employee Clock In/Clock Out
+
+![Clock In or Clock Out Employee - sequence diagram](https://github.com/user-attachments/assets/4ff209c1-8863-41bf-a07f-aaabe78ff6ee)
+
+8. Admin Manages Users
+
+![Manage Users - sequence diagram](https://github.com/user-attachments/assets/73d7a42f-3292-4072-a697-ad9759bf5183)
+
+9. User Login System
+
+![Login System - sequence diagram](https://github.com/user-attachments/assets/a7357472-f64a-4af9-ae8c-edc753d36151)
+
+10. Automatic Staff Notifications (Optional Bonus)
+
+![Automatic Staff Notification - sequence diagram](https://github.com/user-attachments/assets/72337b87-d6cf-4eb4-9595-a2bfe42cd094)
 
 ---
 </div></div>
