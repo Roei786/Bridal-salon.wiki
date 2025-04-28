@@ -1,1 +1,2 @@
-<img width="600" src="https://github.com/user-attachments/assets/2fa69805-6a8a-43a8-b415-7ac030071f11" />
+
+![use case diagram](https://github.com/user-attachments/assets/1ca1b18e-2240-4ba1-b84e-f9e3c423a144)
