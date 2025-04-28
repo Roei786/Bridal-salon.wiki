@@ -306,7 +306,37 @@ Visual representation of the main objects and their relations:
 ![class diagram](https://github.com/user-attachments/assets/679512ee-84dc-4ec2-882e-fae6cf72773d)
 
 ---
+#Sequence Diagrams
+##1.Bride fills Measurement Form
 
+![Bride fills Measurement Form - sequence diagram](https://github.com/user-attachments/assets/19c4fe99-0938-45a9-bff1-87ea39533b4a)
+
+---
+##2.Admin / Employee manages Bride Profile
+
+![Admin or Employee manages Bride Profile - sequence diagram](https://github.com/user-attachments/assets/d544f571-9dbb-4177-b49d-bfebbbde3f52)
+
+---
+##3.Employee Books Appointment
+
+![Employee Books Appointment - sequence diagram](https://github.com/user-attachments/assets/07e0156c-89fc-4103-b337-72d3b4de192e)
+
+---
+##4.Clock In/Clock Out Employee
+
+![Clock In or Clock Out Employee - sequence diagram](https://github.com/user-attachments/assets/75d7feeb-403a-448a-9e23-9b4e978227c8)
+
+---
+##5.Admin generates Reports
+
+![Admin generates Reports - sequence diagram](https://github.com/user-attachments/assets/1506c44e-0118-4023-a50c-5d2bf73c1ecd)
+
+---
+##6.Update Preparation Form
+
+![Update Preparation Form - sequence diagram](https://github.com/user-attachments/assets/7e8b662d-3f63-4500-a363-4be45e51df16)
+
+---
 </div></div>
 <!--EndFragment-->
 </body>
