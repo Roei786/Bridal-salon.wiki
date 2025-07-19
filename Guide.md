@@ -146,6 +146,7 @@
 <img width="185" height="284" alt="image" src="https://github.com/user-attachments/assets/2aff8f61-e66d-4ea4-84a0-68951852f801" />
 
 באזור זה ניתן לראות סיכום שעות חודשי, ללחוץ על **"הצג את המשמרות שלי"** לפירוט, וכן ללחוץ על **"החלף סיסמה"** כדי לקבל מייל לאיפוס סיסמה. 
+
 <img width="344" height="623" alt="image" src="https://github.com/user-attachments/assets/cd7061ee-ea68-401d-8910-f07326a4cecb" />
 
 ---
